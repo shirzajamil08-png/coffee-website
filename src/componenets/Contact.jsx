@@ -76,7 +76,7 @@ function Contact() {
         });
     };
     return(
-        <section id="contact" className="contact-section" data-aos="zoom-in">
+        <section id="contact" className="contact-section" data-aos="fade-right">
             <div className="container">
                 <p className="section-label text-center mb-2">Reserve a Table</p>
                 <h2 className="contact-title text-center mb-5">We'd Love to Host You</h2>
