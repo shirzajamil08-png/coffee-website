@@ -6,7 +6,7 @@ function Hero(){
         <section id="home" className="hero-section d-flex align-items-center">
             <div className="container">
                 <div className="row align-items-center">
-                    <div className="col-lg-6 text-center pb-lg-0 pb-5 text-lg-start order-2 order-lg-1" data-aos="fade-up-right">
+                    <div className="col-lg-6 text-center pb-lg-0 pb-5 text-lg-start order-2 order-lg-1" data-aos="fade-right">
                         <p className="hero-subtitle mb-2">Welcome</p>
                         <h1 className="hero-title mb-3">Toast & Brew</h1>
                         <p className="hero-text mb-4">
