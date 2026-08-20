@@ -16,7 +16,7 @@ function Hero(){
                             Explore Menu
                         </a>
                     </div>
-                    <div className="col-lg-6 order-1 order-lg-2" data-aos="fade-up-left" >
+                    <div className="col-lg-6 order-1 order-lg-2" data-aos="fade-left" >
                         <div className="hero-video-frame">
                             <video
                             src="/videos/Hero-bg.mp4"
