@@ -1,0 +1,64 @@
+
+.hero-section{
+    background: linear-gradient(180deg, #FAE7C0 0%, #F9F2C5 100%);
+    padding-top:  40px;
+}
+.hero-video-frame{
+    width: 100%;
+    max-width: 420px;
+    aspect-ratio: 3/4;
+    margin: 0 auto;
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    mask-image: radial-gradient(ellipse at center, black 60%, transparent 100%);
+    -webkit-mask-image:radial-gradient(ellipse at center, black 60%, transparent 100%);
+}
+.hero-video{
+    width: 100%;
+    height: 80%;
+    border-radius: 30px;
+    object-fit: cover;
+    object-position: center;
+    filter: sepia(25%) saturate(1.2) brightness(1.05) contrast(0.95);
+}
+.hero-subtitle{
+    color: var(--color-tan);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.hero-title{
+    color: var(--color-brown);
+    font-size: 3.5rem;
+    font-weight: 700;
+}
+
+.hero-text{
+    color: var(--color-brown);
+    opacity: 0.8;
+    font-size: 1.1rem;
+    max-width: 450px;
+}
+
+.btn-hero{
+    background-color: var(--color-orange);
+    color: var(--color-cream) !important;
+    border: none;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.btn-hero:hover{
+    background-color: var(--color-brown);
+    color: var(--color-cream) !important;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+    .hero-title{
+        font-size: 2.75rem;
+        /* background-image: url('/toast-and-brew/public/videos/Hero\ bg.mp4'); */
+    }
+}

@@ -1,0 +1,95 @@
+.menu-section{
+    background-color: var(--color-cream);
+    /* padding-bottom: 100px; */
+    padding-top: 100px;
+}
+
+.menu-title{
+    color: var(--color-brown);
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.menu-filters{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.menu-filter-btn{
+    background-color: transparent;
+    border: 2px solid var(--color-brown);
+    color: var(--color-brown);
+    padding: 8px 22px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.menu-filter-btn:hover{
+    background-color: var(--color-tan);
+}
+
+.menu-filter-btn.active{
+    background-color: var(--color-orange);
+    border-color: var(--color-orange);
+    color: var(--color-cream);
+}
+
+.menu-card{
+    background-color: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    /* height: 100%; */
+    box-shadow: 0 8px 24px rgba(66, 41, 34, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(66, 41, 34, 0.15);
+}
+.menu-card-image{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+.menu-card-images{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-card-body{
+    padding: 20px;
+}
+
+.menu-card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.menu-card-name{
+    color: var(--color-brown);
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.menu-card-price{
+    color: var(--color-orange);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.menu-card-desc{
+    color: var(--color-brown);
+    opacity: 0.75;
+    font-size: 0.9rem;
+    margin: 0;
+}

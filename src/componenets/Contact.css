@@ -1,0 +1,56 @@
+.contact-section{
+    background-color: var(--color-tan);
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.contact-title{
+    color: var(--color-brown);
+    font-size: 2.3rem;
+    font-weight: 700;
+}
+
+.contact-form{
+    background-color: var(--color-cream);
+    padding: 40px;
+    border-radius: 24px;
+    box-shadow: 0 12px 32px rgba(66, 41, 34, 0.1);
+}
+
+.form-label{
+    color: var(--color-brown);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+.form-control{
+    border: 2px solid var(--color-tan);
+    border-radius: 10px;
+    padding: 10px 14px;
+    background-color: #fff;
+    color: var(--color-brown);
+}
+
+.form-control:focus{
+    outline: none;
+    border-color: var(--color-orange);
+    box-shadow: 0 0 0 3px rgba(201, 98, 43, 0.15);
+}
+
+.form-control.is-invalid{
+    border-color: #d9534f;
+}
+
+.error-text{
+    color: #d9534f;
+    font-size: 0.82rem;
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+
+.success-text{
+    color: #3a7d44;
+    font-weight: 600;
+}
+
