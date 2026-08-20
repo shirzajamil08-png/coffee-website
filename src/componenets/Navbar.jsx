@@ -1,7 +1,7 @@
 import './Navbar.css'
 function Navbar() {
     return(
-        <nav className="navbar navbar-expand-lg sticky-top" data-aos= "zoom-out" data-aos-duration="3000">
+        <nav className="navbar navbar-expand-lg sticky-top">
             <div className="container">
                 <a href="#home" className="navbar-brand fw-bold fs-3" style={{ color:'var(--color-brown)'}}>
                     Toast & Brew
